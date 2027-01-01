@@ -32,7 +32,7 @@ jobs:
             arch: arm64
             target_dir: aarch64-unknown-linux-musl
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: extractions/setup-just@v4
 
       - name: Login to DockerHub
